@@ -4,7 +4,7 @@
 
 Небольшая информация перед тем как собирать CM/LOS подобные прошивки для **Wileyfox Swift 2/Plus/X (marmite)**.
 
-1. Перед сборкой нужной вам прошивки, проверьте в "default"-ном манифесте, используются ли **"hardware"**-ные исходники Qualcomm'а с репозиторий **LineageOS** (**msm8996**) - (https://github.com/LineageOS/android/blob/cm-14.1/snippets/cm.xml). Если же нет, то смените их на LineageOS в **"default.xml"** или **"roomservice.xml"**.
+1. Перед сборкой нужной вам прошивки, проверьте в "default"-ном манифесте, используются ли **"hardware"**-ные исходники Qualcomm'а с репозиторий **LineageOS** (**msm8996**) - (https://github.com/LineageOS/android/blob/cm-14.1/snippets/cm.xml). Если же нет, то смените их на LineageOS.
 
 2. Проверьте, применены ли следующие коммиты в вашем ROM'e: 
 - https://github.com/LineageOS/android/commit/64e1481a189d34c2e9fa603571f1158164e3654d
