@@ -12,7 +12,7 @@
 
 Если же нет, то примените их вручную или через git.
 
-3. Для работы NFC необходимо подключить следующие репо:
+3. Для работы NFC необходимо подключить следующие репо к сборке:
 - https://github.com/LineageOS/android_vendor_nxp-nfc_opensource_frameworks
 - https://github.com/LineageOS/android_vendor_nxp-nfc_opensource_libnfc-nci
 - https://github.com/LineageOS/android_vendor_nxp-nfc_opensource_Nfc
