@@ -1,4 +1,4 @@
-**Автор:** BeYkeRYkt
+**Автор:** BeYkeRYkt (Vladimir Mikhaylov)
 
 **Ветвь:** cm-14.1
 
